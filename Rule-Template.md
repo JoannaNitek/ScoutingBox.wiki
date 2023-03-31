@@ -1,4 +1,4 @@
-## Rule name
+## Rule no-attr
 
 bla bla bla
 
